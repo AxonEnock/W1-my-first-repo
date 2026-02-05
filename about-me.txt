@@ -1,1 +1,2 @@
 My name is Enock and I'm learning Git.
+I love Learning new technologies.
